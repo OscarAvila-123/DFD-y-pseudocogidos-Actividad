@@ -1,0 +1,45 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+189
+'se desea visualizar si el número es par o impar. En primer lugar, se deberá detectar si el número está comprendido en el rango válido 1 a 10 si no saldra un mensaje reportando la anomalia'
+4
+1
+18
+'Digite el numero'
+5
+1
+3
+num
+7
+0
+1
+22
+num >= 1 and num <= 10
+4
+1
+23
+'numero fuera de rango'
+13
+7
+0
+1
+11
+num mod 2=0
+4
+1
+10
+'Es impar'
+13
+4
+1
+8
+'Es par'
+13
+13
+1
